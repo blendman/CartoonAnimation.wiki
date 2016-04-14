@@ -1,13 +1,13 @@
 **ChangeLogs**
 
 **V 0.14 (11/04/2016)**
---// new
+// new
 - Image : change image
 - Shape : set shape to origin
 - Shape : set origin to shape
 - Shape : set shape to bottom
 - Shape : set shape to top
---// Fixes
+// Fixes
 - fixe some bug in the export for purebasic
 - fixe a bug with Addfx : fx isn't add to the shape
 - fixe a bug With color if load file (because object alpha = 0 with file version < 0.14)
