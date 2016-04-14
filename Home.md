@@ -3,16 +3,16 @@ Welcome to Cartoon (Animation) wiki !
 I will add more informations for the futur versions.
 
 **Help and informations :**
-- Getting started : [Introduction](/CartoonAnimation/wiki/Introduction/)
-- Create shape on the current object-layer : [Create a shape](/CartoonAnimation/wiki/CreateShape/)
-- Change the parameters of the Shape (Size, rotation, position, color, style, FX...) : [Modify a Shape](/p/cartoonanimation/wiki/ChangeShape/)
-- How to move several shapes (on an object-layer) : [Move one or more shapes](/CartoonAnimation/wiki/MoveShape/)
+- Getting started : [Introduction](/blendman/CartoonAnimation/wiki/Introduction/)
+- Create shape on the current object-layer : [Create a shape](/blendman/CartoonAnimation/wiki/CreateShape/)
+- Change the parameters of the Shape (Size, rotation, position, color, style, FX...) : [Modify a Shape](/blendman/cartoonanimation/wiki/ChangeShape/)
+- How to move several shapes (on an object-layer) : [Move one or more shapes](/blendman/CartoonAnimation/wiki/MoveShape/)
 
 **TodoList**
-- Here, you can find my todolist : [todolist]
+- Here, you can find my todolist : [todolist](/blendman/CartoonAnimation/wiki/todolist/)
 
 **ChangeLogs**
-- Here, you can find the changelogs for each version : [changelogs]
+- Here, you can find the changelogs for each version : [changelogs](/blendman/CartoonAnimation/wiki/changelogs/)
 
 **Tutorials**
 No tutorial for the moment ^^.
