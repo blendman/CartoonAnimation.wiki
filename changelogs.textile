@@ -15,13 +15,13 @@
 - various bugfixes
 
 **V 0.13.5 (10/04/2016)**
---// New
+// New
 - Object-layer : alpha 
 - AR Image shape : X,Y,W,H,Repeat
 - add animation system (not finished) : draw fps and currentframe only
 - animation : play, fps, startframe, endframe, currentframe
 - StatusBar
---// Fixes
+// Fixes
 - a few bugs
 
 **V 0.13 (09/04/2016)**
