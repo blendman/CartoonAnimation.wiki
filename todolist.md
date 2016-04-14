@@ -15,6 +15,7 @@ Date : 13/04/2016
 AR = to be changed or improved
 
 ■  creation  / shape tools
+
 ok 0.01 - complexe shape
 ok 0.03 - add/delete pt
 ok 0.07 - circle/ellipse
