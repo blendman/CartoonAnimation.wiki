@@ -3,11 +3,11 @@
 Name : Cartoon  ! (animation)
 Dev : Blendman
 
-Current Public version (beta) : 0.13
-Date : 09/04/2016
+Current Public version (beta) : 0.17
+Date : 19/04/2016
 
-Current Dev version (beta) : 0.15
-Date : 13/04/2016
+Current Dev version (beta) : 0.17.1
+
 
 
 **I) Todolist**
@@ -123,7 +123,12 @@ ok 0.11 - Hide
 ok 0.11 - lock
 ok 0.11 - linked shape
 ok 0.12 - closepath
+ok 0.16 - convert box to complexe shape
+ok 0.16 - convert circle to complexe shape
 - gradient color
+- create gradient
+- save gradient
+- load gradient
 - global Style/color  for shape
 - joint 2 shapes in 1
 - separate the shape in several shapes
@@ -158,13 +163,23 @@ Premade fx : (?)
 
 ■ Timeline
 ok 0.13.5 - buttons play, next, prev, currentframe, start/end frame, fps
-- canvas time & key
-- keyframe visible
-- select keyframe
-- move keyframe
+ok 0.15 - set end frame
+ok 0.15 - set FPS
+ok 0.16 - canvas time & key
+ok 0.16 - keyframe visible
+ok 0.16 - select keyframe
+ok 0.16 - move keyframe
+ok 0.17 - hide layer
+ok 0.17 - lock layer
+ok 0.17 - move currentframe
+ok 0.17 - set loop
 - delete keyframe
 - add keyframe automatic / manual
 - copy/paste keyframe
+- Add Animation layer
+- move layer
+- delete layer
+- set end frame
 
 ■ Animation
 ok 0.13.5 - play system & preview animation (no interpolation)
@@ -188,4 +203,4 @@ ok 0.13.5 - play system & preview animation (no interpolation)
 
 ? -  when clic on nothing, it select the first shape mouse meet (really a bug or a feature ?)
 - layer : w & h : not at the good position with view\x - y
-- rotation doesn't work with : circle,box, line,curve,text, image
+- rotation doesn't work well with : circle,box, line,curve,text, image
