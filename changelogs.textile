@@ -1,5 +1,58 @@
 **ChangeLogs**
 
+
+**V 0.17 (19/04/2016)**
+// New
+- Timeline : buttons play,stop,start,end,loop
+- Timeline : Layer (+name) + button view, hide, selected layer
+- Timeline : frame rules/markers, keyframe, startframe,endframe,currentframe
+- Timeline : event (move keyframe, ascencor, currenframe...)
+- Version : X86 & X64
+
+**V 0.16 (16/04/2016)**
+// New
+- Hex option for : export in purebasic code
+- tool preset : add a new system for tool preset (with saving option)
+- Option tool : change with tool selected
+- Option canvas : now, some options are in the container for main canvas (snap..)
+- Canvas Path : to know if we modify the scene, object or shape (& pt)
+- Toolbar is now vertical
+- view : show anchor of selected shapes
+
+**V 0.15.5  (15/04/2016)**
+// New
+- Submenu : convertToShape (rectangle to shape complexe)
+- Submenu : convertToShape (ellipse to shape complexe)
+- View : Zoom 1000% & 1500%
+
+
+**V 0.15 (13/04/2016)**
+// New
+- View : Zoom 500%
+- View : view center
+- Zoom is no more limited to 250%
+- Option : menu Zoom 500%
+- Option : Show camera Cache
+- Option : camera Cache alpha
+- Now, at start, Cartoon Check For update.
+- point : multi-select & move (line, curve, complexe shape)
+- Point : set soft
+- Point : set hard
+- Help : wiki
+- Help : update
+// Changes
+- when pt selected: we can see a red circle on this point
+- when pt selected: SpinGadget pt X /Y is now updated
+// Fixes
+- when create a new shape, it was a bug with the view (line, curve, circle, box...)
+- when add points, it was a bug with view (line, curve, complexe shape)
+- numerous bugs with add pt fixed
+- Fixe a bug with delete key : work only if the active gadget = main canvas (to not erase our shape by mystake)
+- Fixe a bug for Spingadget point X & Y (doesn't work witht the last point)
+- Fixe a bug with position X & Y object-layer and ShapeFx
+- Fixe a bug when create new doc, object-layer alpha, & size was 0
+- various little bugs fixed
+
 **V 0.14 (11/04/2016)**
 // new
 - Image : change image
