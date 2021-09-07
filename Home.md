@@ -9,7 +9,7 @@ I will add more informations for the futur versions.
 - How to move several shapes (on an object-layer) : [Move one or more shapes](/blendman/CartoonAnimation/wiki/MoveShape/)
 
 **TodoList**
-- Here, you can find my todolist : [todolist](/blendman/CartoonAnimation/wiki/todolist/)
+- Here, you can find my todolist : [todolist](/blendman/CartoonAnimation/blob/master/doc/todolist.txt)
 
 **ChangeLogs**
 - Here, you can find the changelogs for each version : [changelogs](/blendman/CartoonAnimation/blob/master/changelog.txt)
