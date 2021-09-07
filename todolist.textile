@@ -3,10 +3,10 @@
 Name : Cartoon  ! (animation)
 Dev : Blendman
 
-Current Public version (beta) : 0.17
-Date : 19/04/2016
+Current Public version (beta) : 0.38
+Date : 5 september 2021 (update the todolist with more features)
 
-Current Dev version (beta) : 0.17.1
+Current Dev version (beta) : 0.39
 
 
 
@@ -15,35 +15,42 @@ Current Dev version (beta) : 0.17.1
 AR = to be changed or improved
 
 ■  creation  / shape tools
-
 ok 0.01 - complexe shape
-ok 0.03 - add/delete pt
+ok 0.03 - add pt (add point at the end of the curve of line)
+ok 0.03 - delete point
 ok 0.07 - circle/ellipse
 ok 0.07 - rectangle/ square
-ok 0.08 - line
-ok 0.08 - curve
+ok 0.08 - line (clic+ctrl to add more point)
+ok 0.08 - curve (clic+ctrl to add more point)
 ok 0.09 - text
 ok 0.09 - image
-- round rectangle / square
-- free drawing line
-??? - other shape : triangle, start, polygon
+ok - round rectangle / square
+ok - free drawing tool line
+ok - free drawing tool curve
+ - other shape : triangle, start, polygon predefined
 
 ■ Transformations
 ok 0.03 - move shape 
 ok 0.03 - add or delete shape
 ok 0.04 - scale shape 
 ok 0.05 - Rotate shape 
-ok 0.07 AR - add offset for rotation & scale
-ok 0.07 AR - rotation by center/offset
+ok 0.07 need improvement - add center for rotation & scale
+ok 0.07 - rotation by center
+ok - scale by center
 ok 0.08 - merge objet file : to add new object
 ok 0.15 - move pts selected (several)
-- scale by centre/offset
-- insert a pt between two points
+ok - scale selection points
+ok - rotate selection of points
+ok but need improvement (only shape and point for now) - mode edition : all/objet/shape/points
+ok - insert a pt between two points selected
+ok - tool miror for single shape or selection in center (horizontal and vertical)
+- tool miror : with selection and boundingbox
 
 ■ UI (toolbar)
 ok 0.06 - pan
 ok 0.06 - zoom
-ok 0.10 AR - offset : origin, cursor, center, selection
+ok 0.10 AR - offset : origin (=center), selection (boundingbox)
+- offset : mouse cursor, selected shape
 ok 0.10 - snap, snapX, snapY
 
 ■ File 
@@ -55,13 +62,13 @@ ok 0.10 - export scene (camera x,y,w,h)
 ok 0.12 - Export pb command processus
 - Import pb command processus (?)
 - Import SVG
-- Export SVG
+ok 0.37 - Export SVG
 - save images sequence of animation (from start to end frame) in png, jpg
 - export animation in AVI (?)
-- export option : size in %
+ok - export option : size in %
 - export option : all
-- export option : selected object only
-- export option : by shape
+ok 0.39.1 - export option : selected object only
+ok - export option : by Layer
 - export option : start - end frame for export (use the animation start /end or custom)
 
 
@@ -72,12 +79,16 @@ ok 0.14 - set shape to bottom
 ok 0.14 - set shape to top
 ok 0.14 - set shape to origin
 ok 0.14 - set shape to cursor
+ok - set Origin to shape
+ok - set origin to cursor
 
 ■ options
 ok 0.09 - load options
 ok 0.09 - save options
 ok 0.13 - background color
 ok 0.13 - background checker
+ok - background image (+load, scale, alpha, crop)
+ok - window background image ( to set x,y,w,h, crop...)
 
 ■ window (interface)
 ok 0.01 - drawing (& shapekey)
@@ -101,7 +112,7 @@ ok 0.13.5 AR - layer alpha
 - merge all objects
 - merge all visible
 - duplicate layer
-- send object to library (bank)
+ok with saving - send object to library (bank)
 - layer parenting (to another object)
 - fix object to camera
 
@@ -111,28 +122,32 @@ ok 0.09 - change font
 
 ■ Image 
 ok 0.07 - image tool 
-ok 0.07- image alpha
+ok 0.07 - image alpha
 ok 0.13.5 - image repeat
 ok 0.13.5 - image w,h
-ok 0.13.5 AR - image x,y
+ok 0.13.5 - image x,y
 ok 0.14 - change image
 
 ■ Shape parameters
 ok 0.04 - add path style  : filled, line, dash, dot
 ok 0.11 - Hide
 ok 0.11 - lock
-ok 0.11 - linked shape
+ok 0.11 - linked shape (to use the drawing mode "intersect")
 ok 0.12 - closepath
 ok 0.16 - convert box to complexe shape
 ok 0.16 - convert circle to complexe shape
-- gradient color
+wip - gradient color
 - create gradient
 - save gradient
 - load gradient
 - global Style/color  for shape
-- joint 2 shapes in 1
+ok 0.39 - joint several shapes in 1
 - separate the shape in several shapes
-- parenting : set parent from shape
+ok - parenting : set parent from shape
+ok but need improvement - unparenting
+ok but need improvement - parenting : move parent -> move children
+- parenting : scale parent -> scale children
+- parenting : rotate parent-> rotate children
 
 ■ point parameter (for line, curve, complex shape)
 ok 0.15 - set point hard
@@ -201,6 +216,5 @@ ok 0.13.5 - play system & preview animation (no interpolation)
 
 **II) BUGS**
 
-? -  when clic on nothing, it select the first shape mouse meet (really a bug or a feature ?)
 - layer : w & h : not at the good position with view\x - y
-- rotation doesn't work well with : circle,box, line,curve,text, image
+- rotation doesn't work well with text
