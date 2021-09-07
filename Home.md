@@ -12,7 +12,7 @@ I will add more informations for the futur versions.
 - Here, you can find my todolist : [todolist](/blendman/CartoonAnimation/wiki/todolist/)
 
 **ChangeLogs**
-- Here, you can find the changelogs for each version : [changelogs](/blendman/CartoonAnimation/wiki/changelogs/)
+- Here, you can find the changelogs for each version : [changelogs](/blendman/CartoonAnimation/blob/master/changelog.txt)
 
 **Tutorials**
 No tutorial for the moment ^^.
